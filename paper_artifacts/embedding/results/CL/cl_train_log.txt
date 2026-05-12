@@ -1,0 +1,27 @@
+[Epoch 1] train_loss=0.496786 val_loss=0.417160
+[Epoch 2] train_loss=0.389745 val_loss=0.400556
+[Epoch 3] train_loss=0.381446 val_loss=0.398047
+[Epoch 4] train_loss=0.377223 val_loss=0.397921
+[Epoch 5] train_loss=0.374790 val_loss=0.395849
+[Epoch 6] train_loss=0.372439 val_loss=0.395060
+[Epoch 7] train_loss=0.370647 val_loss=0.391902
+[Epoch 8] train_loss=0.369661 val_loss=0.392064
+[Epoch 9] train_loss=0.367158 val_loss=0.392300
+[Epoch 10] train_loss=0.366854 val_loss=0.390790
+[Epoch 11] train_loss=0.364696 val_loss=0.390418
+[Epoch 12] train_loss=0.364219 val_loss=0.388605
+[Epoch 13] train_loss=0.362384 val_loss=0.393053
+[Epoch 14] train_loss=0.361225 val_loss=0.392588
+[Epoch 15] train_loss=0.361867 val_loss=0.387714
+[Epoch 16] train_loss=0.359454 val_loss=0.393542
+[Epoch 17] train_loss=0.359274 val_loss=0.387928
+[Epoch 18] train_loss=0.358730 val_loss=0.390450
+[Epoch 19] train_loss=0.356267 val_loss=0.388356
+[Epoch 20] train_loss=0.356264 val_loss=0.386355
+[Epoch 21] train_loss=0.353889 val_loss=0.390646
+[Epoch 22] train_loss=0.354145 val_loss=0.390566
+[Epoch 23] train_loss=0.352700 val_loss=0.394184
+[Epoch 24] train_loss=0.352769 val_loss=0.394082
+[Epoch 25] train_loss=0.351081 val_loss=0.391770
+best_val_loss=0.386355
+total_time_sec=6.0422

@@ -1,0 +1,116 @@
+{
+  "timestamp": "2025-11-11T17:15:56",
+  "settings": {
+    "profile": "FL_GMM_k2_d14",
+    "n_clients": 8,
+    "n_sum": 6463,
+    "n_val": 2175,
+    "d": 14,
+    "k": 2,
+    "covariance_type": "full",
+    "reg_covar": 1e-06,
+    "max_iter": 200,
+    "dtype_transmit": "float64",
+    "feature_cols": [
+      "patientGender",
+      "patientAge",
+      "glasgowScale",
+      "hematocrit",
+      "hemoglobin",
+      "leucocitos",
+      "lymphocytes",
+      "urea",
+      "creatinine",
+      "platelets",
+      "diuresis",
+      "SBP",
+      "DBP",
+      "glasgowScale_missing"
+    ]
+  },
+  "paths": {
+    "output_dir": "C:\\Users\\Yan\\Desktop\\Practicing-Federated-Learning-main\\chapter03_Python_image_classification\\CHUC\\densityMeasure\\FL_GMM\\shared\\FL_GMM_k2_d14",
+    "fed_model": "C:\\Users\\Yan\\Desktop\\Practicing-Federated-Learning-main\\chapter03_Python_image_classification\\CHUC\\densityMeasure\\FL_GMM\\shared\\FL_GMM_k2_d14\\fed_gmm_model.pkl",
+    "reliability_train_csv": "C:\\Users\\Yan\\Desktop\\Practicing-Federated-Learning-main\\chapter03_Python_image_classification\\CHUC\\densityMeasure\\FL_GMM\\shared\\FL_GMM_k2_d14\\reliability_gmm_train.csv",
+    "reliability_val_csv": "C:\\Users\\Yan\\Desktop\\Practicing-Federated-Learning-main\\chapter03_Python_image_classification\\CHUC\\densityMeasure\\FL_GMM\\shared\\FL_GMM_k2_d14\\reliability_gmm_val.csv"
+  },
+  "complexity": {
+    "preprocess_ops": 180964,
+    "training_ops": 56084224,
+    "alignment_ops": 448,
+    "aggregation_ops": 3136,
+    "scoring_ops": 3386096,
+    "total_ops": 59654868,
+    "human_readable": {
+      "preprocess": "180.964 KOp",
+      "training": "56.084 MOp",
+      "alignment": "448",
+      "aggregation": "3.136 KOp",
+      "scoring": "3.386 MOp",
+      "total": "59.655 MOp"
+    },
+    "per_client_training_detail": [
+      {
+        "client": 1,
+        "n_samples": 2034,
+        "iters": 9,
+        "approx_ops": 14401296
+      },
+      {
+        "client": 2,
+        "n_samples": 128,
+        "iters": 16,
+        "approx_ops": 1693440
+      },
+      {
+        "client": 3,
+        "n_samples": 2642,
+        "iters": 12,
+        "approx_ops": 24921792
+      },
+      {
+        "client": 4,
+        "n_samples": 546,
+        "iters": 20,
+        "approx_ops": 8671040
+      },
+      {
+        "client": 5,
+        "n_samples": 442,
+        "iters": 3,
+        "approx_ops": 1056048
+      },
+      {
+        "client": 6,
+        "n_samples": 161,
+        "iters": 23,
+        "approx_ops": 3029376
+      },
+      {
+        "client": 7,
+        "n_samples": 468,
+        "iters": 6,
+        "approx_ops": 2234400
+      },
+      {
+        "client": 8,
+        "n_samples": 42,
+        "iters": 2,
+        "approx_ops": 76832
+      }
+    ]
+  },
+  "communication": {
+    "param_count_per_model": 422,
+    "upload_bytes_per_client": 3376,
+    "upload_bytes_total": 27008,
+    "download_bytes_per_client": 3600,
+    "download_bytes_total": 28800,
+    "human_readable": {
+      "upload_per_client": "3.30 KB",
+      "upload_total": "26.38 KB",
+      "download_per_client": "3.52 KB",
+      "download_total": "28.12 KB"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+phase,client,n_samples,iters,approx_ops
+train_client,1,2034,23,384745472
+train_client,2,128,2,2228224
+train_client,3,2642,17,369049600
+train_client,4,546,31,140689408
+train_client,5,442,10,36864000
+train_client,6,161,2,2768896
+train_client,7,468,13,50692096
+train_client,8,42,2,819200
+preprocess,,6463,,206816
+align,,,,57344
+aggregate,,,,32768
+score_train,,6463,,26472448
+score_val,,2175,,8908800
+total,,,,1023535072

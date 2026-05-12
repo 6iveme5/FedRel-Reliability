@@ -1,0 +1,5 @@
+load_sec=0.0080
+dist_sec=1.7684
+score_sec=0.0000
+total_sec=1.7764
+use_real_he=False

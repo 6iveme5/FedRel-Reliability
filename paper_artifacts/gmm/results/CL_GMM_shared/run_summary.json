@@ -1,0 +1,57 @@
+{
+  "train_samples": 6463,
+  "val_samples": 2175,
+  "n_features": 16,
+  "gmm_n_components": 16,
+  "covariance_type": "full",
+  "random_state": 42,
+  "paths": {
+    "train_csv": "C:\\Users\\Yan\\Desktop\\Practicing-Federated-Learning-main\\chapter03_Python_image_classification\\CHUC\\densityMeasure\\CL_GMM\\shared\\reliability_gmm_train.csv",
+    "val_csv": "C:\\Users\\Yan\\Desktop\\Practicing-Federated-Learning-main\\chapter03_Python_image_classification\\CHUC\\densityMeasure\\CL_GMM\\shared\\reliability_gmm_val.csv",
+    "bic_csv": "C:\\Users\\Yan\\Desktop\\Practicing-Federated-Learning-main\\chapter03_Python_image_classification\\CHUC\\densityMeasure\\CL_GMM\\shared\\gmm_bic_table.csv"
+  },
+  "complexity": {
+    "problem_size": {
+      "n_train": 6463,
+      "n_val": 2175,
+      "d": 16,
+      "k_star": 16,
+      "covariance_type": "full"
+    },
+    "preprocess_ops": 276416,
+    "training_ops": 1875244032,
+    "training_per_k_detail": [
+      {
+        "k": 1,
+        "iters": 2,
+        "approx_ops": 6626304
+      },
+      {
+        "k": 2,
+        "iters": 12,
+        "approx_ops": 79515648
+      },
+      {
+        "k": 4,
+        "iters": 13,
+        "approx_ops": 172283904
+      },
+      {
+        "k": 8,
+        "iters": 25,
+        "approx_ops": 662630400
+      },
+      {
+        "k": 16,
+        "iters": 18,
+        "approx_ops": 954187776
+      }
+    ],
+    "scoring_ops": 35381248,
+    "total_ops": 1910901696,
+    "communication": {
+      "network_bytes": 0,
+      "note": "集中式基线：无跨设备网络通信；仅本地磁盘 I/O。"
+    }
+  }
+}

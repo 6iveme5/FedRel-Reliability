@@ -1,0 +1,5 @@
+in_dim=14, rounds=3, local_epochs=3, mu=0.01
+[Round 1] avg_local_loss=0.517230
+[Round 2] avg_local_loss=0.387562
+[Round 3] avg_local_loss=0.378065
+total_time_sec=3.4879

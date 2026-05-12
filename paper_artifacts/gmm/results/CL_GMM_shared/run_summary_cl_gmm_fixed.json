@@ -1,0 +1,40 @@
+{
+  "timestamp": "2025-11-11T17:37:30",
+  "setting": {
+    "mode": "CL-Fixed",
+    "k": 16,
+    "d": 16,
+    "covariance_type": "full",
+    "reg_covar": 1e-06,
+    "max_iter": 200,
+    "random_state": 42
+  },
+  "problem_size": {
+    "n_train": 6463,
+    "n_val": 2175
+  },
+  "paths": {
+    "train_csv": "C:\\Users\\Yan\\Desktop\\Practicing-Federated-Learning-main\\chapter03_Python_image_classification\\CHUC\\densityMeasure\\CL_GMM\\shared\\reliability_gmm_train.csv",
+    "val_csv": "C:\\Users\\Yan\\Desktop\\Practicing-Federated-Learning-main\\chapter03_Python_image_classification\\CHUC\\densityMeasure\\CL_GMM\\shared\\reliability_gmm_val.csv"
+  },
+  "complexity": {
+    "preprocess_ops": 206816,
+    "training_ops": 954187776,
+    "scoring_ops": 35381248,
+    "total_ops": 989775840,
+    "human_readable": {
+      "preprocess": "206.816 KOp",
+      "training": "954.188 MOp",
+      "scoring": "35.381 MOp",
+      "total": "989.776 MOp"
+    },
+    "training_detail": {
+      "n_iter": 18,
+      "per_iter_formula": "full: 2*n*k*d^2 + k*d^3 ; diag: 2*n*k*d"
+    }
+  },
+  "communication": {
+    "network_bytes": 0,
+    "note": "集中式：无跨设备网络通信；仅本地磁盘 I/O。"
+  }
+}

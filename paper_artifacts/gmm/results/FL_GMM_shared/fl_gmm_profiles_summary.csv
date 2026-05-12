@@ -1,0 +1,3 @@
+profile,k,d,cov,n_clients,n_sum,n_val,ops_total,ops_total_h,ops_train_h,upload_client,upload_total,download_client,download_total,output_dir
+FL_GMM_k2_d14,2,14,full,8,6463,2175,59654868,59.655 MOp,56.084 MOp,3.30 KB,26.38 KB,3.52 KB,28.12 KB,C:\Users\Yan\Desktop\Practicing-Federated-Learning-main\chapter03_Python_image_classification\CHUC\densityMeasure\FL_GMM\shared\FL_GMM_k2_d14
+FL_GMM_k16_d16,16,16,full,8,6463,2175,1023535072,1.024 GOp,987.857 MOp,34.12 KB,273.00 KB,34.38 KB,275.00 KB,C:\Users\Yan\Desktop\Practicing-Federated-Learning-main\chapter03_Python_image_classification\CHUC\densityMeasure\FL_GMM\shared\FL_GMM_k16_d16

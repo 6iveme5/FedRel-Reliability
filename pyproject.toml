@@ -1,0 +1,14 @@
+[project]
+name = "fedrel-reliability-transfer"
+version = "0.1.0"
+description = "Clean FedRel implementation for centralized-to-federated reliability transfer experiments."
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "pandas",
+    "scipy",
+    "scikit-learn",
+]
+
+[tool.setuptools]
+packages = ["fedrel"]

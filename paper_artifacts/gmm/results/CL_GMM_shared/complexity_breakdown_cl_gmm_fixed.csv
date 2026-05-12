@@ -1,0 +1,6 @@
+phase,approx_ops,note
+preprocess,206816,fit+transform
+training,954187776,n_iter=18
+scoring,35381248,train+val
+total,989775840,
+comm,0,network bytes = 0

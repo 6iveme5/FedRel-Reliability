@@ -1,0 +1,2 @@
+method,Spearman,Pearson,MAE,R2,n_samples,FL_npz,CL_csv
+FL-RHH(s_kernel_global) vs CL-RHH,0.24220068579971876,0.24439529874440827,0.5857218577817072,-5.834504973851093,2175,C:\Users\Yan\Desktop\Practicing-Federated-Learning-main\chapter03_Python_image_classification\CHUC\densityMeasure\FL_RHH\RHH_Hashes\RHH_GLOBAL_TEST_SCORES_b256.npz,C:\Users\Yan\Desktop\Practicing-Federated-Learning-main\chapter03_Python_image_classification\CHUC\densityMeasure\densityMeasure\CL_RHH\results\reliability_rhh_cl.csv
